@@ -1,6 +1,7 @@
 # Welcome to the cadernoKotlin_java wiki!
 ## Como criar "hello word" com kotlin.
-###//abrir tg fum main
+
+//abrir tg fum main
 fun main() {
 //pode usar a função print ou println(mover texto para baixo) para digitar na linha de baixo
   println("AIN delicia");
