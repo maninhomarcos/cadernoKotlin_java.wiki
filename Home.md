@@ -2,19 +2,20 @@
 ## Como criar "hello word" com kotlin.
 
     //abrir tg fum main
-fun main() {
+
+  fun main() {
     //pode usar a função print ou println(mover texto para baixo) para digitar na linha de baixo
-  println("AIN delicia");
-  println("Maravilha da roça");
-  println("16? N parece.");
+
+  print("Hello World!");
+  print("I am learning Kotlin.");
+  println("It is awesome!");
+
     //printar numeros sem aspas faz a soma deles
   println(5+4);
     //com aspas escreve eles
   println("5+2");
   
-  print("Hello World!");
-  print("I am learning Kotlin.");
-  println("It is awesome!");
+ 
     //variaveis em kotlin (primeiro nome e sobrenome)
 
     // criando variavel nome
