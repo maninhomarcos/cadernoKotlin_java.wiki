@@ -35,3 +35,5 @@ fun main() {
 
     println("A soma do n1 + n2 é: $resultado")
 }
+
+link: https://replit.com/@MarcosAndre35/kotlin3#main.kt
