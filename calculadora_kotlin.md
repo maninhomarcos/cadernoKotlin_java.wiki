@@ -12,12 +12,15 @@ fun main() {
    **// Solicitar ao usuário que insira o valor de numero1**
 
     print("Digite o valor de numero1: ")
+_aqui deixamos que o numero para soma seja mudado_
     var numero1 = readLine()?.toIntOrNull() ?: 0
     println(numero1)
 
   **// Solicitar ao usuário que insira o valor de numero2**
 
+
     print("Digite o valor de numero2: ")
+_aqui deixamos que o numero para soma seja mudado_
     var numero2 = readLine()?.toIntOrNull() ?: 0
     println(numero2)
 
