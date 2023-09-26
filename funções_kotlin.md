@@ -1,4 +1,10 @@
 ### //criação da minha função olá mundo
+ `Esta é uma função que não aceita nenhum parâmetro e imprime "olá Mundo" quando chamada.`
+
+
+
+
+
 _fun olaMundo(){_
   
 
@@ -13,6 +19,12 @@ _println("olá Mundo")_
 
 _}_
 ### //função passando parametros
+ `Esta função aceita um parâmetro "nome" do tipo String e imprime uma saudação com o nome fornecido.`
+
+
+
+
+
 _fun bemV(nome: String) {_
 
 
@@ -29,7 +41,7 @@ _fun bemV(nome: String) {_
 
 _}_
 ### //função com varios paramentros
-
+`Esta função aceita dois parâmetros, nome do tipo String e idade do tipo Int, e imprime uma mensagem contendo o nome e a idade`
 
 
 
@@ -43,6 +55,17 @@ _fun idade(nome:String,idade:Int){_
   _println(nome + " tem "+idade+" anos ")_
   
 }
+
+
+
+
+
+`Esta função aceita dois parâmetros inteiros, n1 e n2, e imprime a soma deles.`
+
+
+
+
+
 _fun soma(n1:Int,n2:Int){_
 
 
@@ -53,6 +76,17 @@ _fun soma(n1:Int,n2:Int){_
   
 }
 ### //passando parametro e obtendo retorno
+
+
+
+
+
+`Esta função aceita um parâmetro inteiro x e retorna o valor de x incrementado em 1.`
+
+
+
+
+
 _fun incremento(x: Int): Int {_
 
 
@@ -68,6 +102,16 @@ _fun incremento(x: Int): Int {_
 _}_
 
 ### //soma com retorno
+
+
+
+
+`Esta função aceita dois parâmetros inteiros, num1 e num2, e retorna a soma deles como um valor inteiro.`
+
+
+
+
+
 _fun soma2(num1:Int,num2:Int):Int{_
 
 
@@ -79,6 +123,16 @@ _fun soma2(num1:Int,num2:Int):Int{_
 _}_
 
 ### //divide()dois numeros reais
+
+
+
+
+`Esta função aceita dois parâmetros do tipo Double, numero1 e numero2, e retorna o resultado da divisão de numero1 por numero2 como um valor Double.`
+
+
+
+
+
 _fun dividir(numero1:Double,numero2:Double): Double{_
 
 
@@ -96,6 +150,16 @@ _}_
 
 
 ### //aqui a função principal do programa kotlin
+
+
+
+
+`função principal do programa Kotlin. Aqui, várias funções são chamadas:`
+
+
+
+
+
 _fun main(){_
 
 
@@ -167,6 +231,12 @@ _fun main(){_
 
 
 
+ `resultado é armazenado na variável "result", que é então impressa.`
+
+
+
+
+
   _println(result)_
 
 
@@ -175,6 +245,11 @@ _fun main(){_
 
 ### //resultado divisão
   _var divresultado=dividir(100.0,2.0)_
+
+
+
+
+`foi chamado para calcular a divisão e exibir`
 
 
 
